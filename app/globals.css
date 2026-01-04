@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Custom animations */
+  --animate-sun-set: sun-set 20s ease-in-out infinite;
+  --animate-sky-transition: sky-transition 20s ease-in-out infinite;
+  --animate-cloud-1: cloud-move-1 25s linear infinite;
+  --animate-cloud-2: cloud-move-2 35s linear infinite;
+  --animate-cloud-3: cloud-move-3 30s linear infinite;
+  --animate-twinkle: twinkle 2s ease-in-out infinite;
+  --animate-stars-appear: stars-appear 20s ease-in-out infinite;
+  --animate-pulse-slow: pulse-slow 3s ease-in-out infinite;
+  --animate-tree-sway: tree-sway 4s ease-in-out infinite;
+  --animate-tail-wag: tail-wag 0.5s ease-in-out infinite;
+  --animate-wag: wag 0.3s ease-in-out infinite;
+  --animate-kid-bounce: kid-bounce 2s ease-in-out infinite;
+  --animate-butterfly-1: butterfly-1 8s ease-in-out infinite;
+  --animate-butterfly-2: butterfly-2 10s ease-in-out infinite;
+  --animate-flutter: flutter 0.3s ease-in-out infinite;
+  --animate-wing-left: wing-left 0.2s ease-in-out infinite;
+  --animate-wing-right: wing-right 0.2s ease-in-out infinite;
+  --animate-flower-sway: flower-sway 3s ease-in-out infinite;
+  --animate-bird-fly: bird-fly 15s linear infinite;
+  --animate-bird-fly-2: bird-fly-2 20s linear infinite;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Sun setting animation */
+@keyframes sun-set {
+  0%, 100% { top: 15%; }
+  50% { top: 45%; }
+}
+
+/* Sky color transition */
+@keyframes sky-transition {
+  0%, 100% {
+    background: linear-gradient(to bottom, #38bdf8, #fdba74 60%, #fb7185);
+  }
+  50% {
+    background: linear-gradient(to bottom, #1e3a5f, #c2410c 40%, #9f1239 70%, #581c87);
+  }
+}
+
+/* Cloud animations */
+@keyframes cloud-move-1 {
+  0% { left: -15%; }
+  100% { left: 110%; }
+}
+
+@keyframes cloud-move-2 {
+  0% { left: 110%; }
+  100% { left: -15%; }
+}
+
+@keyframes cloud-move-3 {
+  0% { left: -20%; }
+  100% { left: 115%; }
+}
+
+/* Stars twinkling */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes stars-appear {
+  0%, 30% { opacity: 0; }
+  50% { opacity: 1; }
+  70%, 100% { opacity: 0; }
+}
+
+/* Sun glow pulse */
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.2); opacity: 0.8; }
+}
+
+/* Tree swaying */
+@keyframes tree-sway {
+  0%, 100% { transform: rotate(0deg) scale(var(--tw-scale-x, 1)); }
+  25% { transform: rotate(1deg) scale(var(--tw-scale-x, 1)); }
+  75% { transform: rotate(-1deg) scale(var(--tw-scale-x, 1)); }
+}
+
+/* Dog tail wag */
+@keyframes tail-wag {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(10deg); }
+}
+
+@keyframes wag {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(20deg); }
+}
+
+/* Kid bouncing */
+@keyframes kid-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Butterfly flying */
+@keyframes butterfly-1 {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(30px, -20px); }
+  50% { transform: translate(60px, 0); }
+  75% { transform: translate(30px, 20px); }
+  100% { transform: translate(0, 0); }
+}
+
+@keyframes butterfly-2 {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-40px, 15px); }
+  50% { transform: translate(-80px, 0); }
+  75% { transform: translate(-40px, -15px); }
+  100% { transform: translate(0, 0); }
+}
+
+/* Wing flapping */
+@keyframes flutter {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+@keyframes wing-left {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(0.7); }
+}
+
+@keyframes wing-right {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(0.7); }
+}
+
+/* Flower swaying */
+@keyframes flower-sway {
+  0%, 100% { transform: rotate(0deg); }
+  33% { transform: rotate(5deg); }
+  66% { transform: rotate(-5deg); }
+}
+
+/* Birds flying */
+@keyframes bird-fly {
+  0% { left: -5%; transform: translateY(0); }
+  25% { transform: translateY(-10px); }
+  50% { transform: translateY(0); }
+  75% { transform: translateY(-10px); }
+  100% { left: 105%; transform: translateY(0); }
+}
+
+@keyframes bird-fly-2 {
+  0% { right: -5%; transform: translateY(0); }
+  25% { transform: translateY(10px); }
+  50% { transform: translateY(0); }
+  75% { transform: translateY(10px); }
+  100% { right: 105%; transform: translateY(0); }
+}
